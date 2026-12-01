@@ -18,4 +18,3 @@
 
 &emsp;<sub>🌧️ thanks for stopping by</sub>
 
-<br clear="left">
